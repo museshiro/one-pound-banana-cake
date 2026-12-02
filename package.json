@@ -1,0 +1,1 @@
+{"description":"One Pound, One Perfect Banana Cake — a classic banana cake recipe built on one pound each of flour, butter, sugar, eggs and very ripe bananas.","license":"MIT","main":"main.ts","name":"one-pound-banana-cake","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
